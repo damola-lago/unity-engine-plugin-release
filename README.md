@@ -2,7 +2,7 @@
 Lagomorph AI Unity Plugin Installer
 
 ## Supported Plaftorms
-- Windows (latest release [here](https://github.com/LagomorphAI/unity-engine-plugin-release/releases/download/v1.0.0/lagomorph_plugin_v1_0_0.zip)
+- Windows (Unity 6: latest release [here](https://github.com/LagomorphAI/unity-engine-plugin-release/releases/download/v1.0.0/lagomorph_plugin_v1_0_0.zip))
 - Mac and Linux coming soon. Watch this space!
 
 ## Installation
